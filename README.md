@@ -32,6 +32,8 @@ Prime Video keeps adding movies and shows, but it is unclear what the library is
 - IMDb score has only a weak link to votes, popularity and runtime, so **popularity is not a reliable signal of quality**.
 - About **289 "hidden gems"** score 8 or higher but have fewer than 1,000 votes.
 
+Full write-up: [reports/business_insights.md](reports/business_insights.md)
+
 ## Visual highlights
 
 | | |
@@ -65,9 +67,9 @@ amazon-prime-video-analysis/
 ├── notebooks/
 │   └── Amazon_Prime_EDA.ipynb
 ├── data/
-│   └── README.md
+│   └── README.md          # how to get and place the CSV files
 ├── images/
-│   └── visualizations/
+│   └── visualizations/    # charts saved by the notebook
 ├── reports/
 │   └── business_insights.md
 ├── requirements.txt
@@ -77,7 +79,7 @@ amazon-prime-video-analysis/
 ## How to run
 
 ```bash
-git clone https://github.com/utkarsh562/amazon-prime-video-analysis.git
+git clone https://github.com/<your-username>/amazon-prime-video-analysis.git
 cd amazon-prime-video-analysis
 pip install -r requirements.txt
 # put titles.csv and credits.csv in the data/ folder (see data/README.md)
@@ -99,4 +101,4 @@ The dataset ends in 2022 (2022 is partial). Ratings are user-generated and missi
 ## Author
 
 **Utkarsh Pathak** · Computer Science (AIML), Chandigarh University  
-GitHub: [utkarsh562](https://github.com/utkarsh562)
+LinkedIn: <add your link> · GitHub: <add your link>
